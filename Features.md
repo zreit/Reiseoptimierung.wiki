@@ -6,3 +6,5 @@ Our end-goal is to develop and maintain an API, which provides an endpoint that 
 
 # Long-term goals
 We would like for this API to be used in various regional, as well as national train navigator applications. We would also want to enhance the functionality by making corrective course suggestions, when a delay might endanger previously made plans. 
+
+![aai_release_plan](https://user-images.githubusercontent.com/75118343/176657725-32ff05eb-e426-405b-8296-3cc385af4354.png)
