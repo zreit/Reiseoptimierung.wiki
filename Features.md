@@ -1,3 +1,7 @@
+# Scope
+To cover the whole train infrastructure would be too much in the beginning. So we decided to focus on the route Stuttgart Hauptbahnhof to Esslingen a.N. between 2 pm and 3pm on a normal day of the week. The lines which operate on that route in this timeframe are the S1 and the RE5.
+
+
 # Overall goals
 Our end-goal is to develop and maintain an API, which provides an endpoint that calculates the probability of an estimated delay. This endpoint should be able to take in the departure train to its destination at a certain time.
 
