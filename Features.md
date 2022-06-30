@@ -1,5 +1,8 @@
 # Overall goals
 Our end-goal is to develop and maintain an API, which provides an endpoint that calculates the probability of an estimated delay. This endpoint should be able to take in the departure train to its destination at a certain time.
 
+![aai_architecture](https://user-images.githubusercontent.com/75118343/176657408-7e2cda2b-739c-44df-84a2-6ce1bdd2d377.png)
+
+
 # Long-term goals
 We would like for this API to be used in various regional, as well as national train navigator applications. We would also want to enhance the functionality by making corrective course suggestions, when a delay might endanger previously made plans. 
